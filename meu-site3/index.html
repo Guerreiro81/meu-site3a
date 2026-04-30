@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br
+">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MeuSite</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Entre em contato</h1>
+        <p>Preencha o formulário abaixo.</p>
+    </header>
+    <nav>...</nav>
+
+    <!-- CONTEÚDO -->
+    <main>
+        <form action="obrigado.html" method="get">
+            <fieldset>
+                <legend>Dados pessoais</legend>
+                <div class="campo">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required minlength="3">
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="voce@email.com" required>
+                </div>
+            </fieldset>
+            <div class="campo">
+                <label for="assunto">Assunto</label>
+                <select id="assunto" name="assunto" required>
+                    <option value="">Selecione...</option>
+                    <option value="orcamento">Orçamento</option>
+                    <option value="suporte">Suporte técnico</option>
+                    <option value="outro">Outro</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="5" minlength="20" required
+                    placeholder="Escreva sua mensagem..."></textarea>
+            </div>
+            <div class="campo">
+                <input type="checkbox" id="termos" name="termos" required>
+                <label for="termos">
+                    Aceito os
+                    <a href="termos.html">termos de uso</a>
+                </label>
+            </div>
+
+            <div class="botoes">
+                <button type="reset">Limpar</button>
+                <button type="submit">Enviar mensagem</button>
+            </div>
+            <fieldset>
+                <legend>Mensagem</legend>
+                <!-- campos aqui -->
+            </fieldset>
+            <div class="botoes">
+                <button type="reset">Limpar formulário</button>
+                <button type="submit">Enviar mensagem</button>
+            </div>
+
+        </form>
+
+
+        <h2>Horários de atendimento</h2>
+        <table>
+            <caption>Horários de atendimento</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Dia</th>
+                    <th scope="col">Horário</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Seg–Sex</td>
+                    <td>8h–18h</td>
+                </tr>
+                <tr>
+                    <td>Sábado</td>
+                    <td>9h–13h</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="2">Domingo: fechado</td>
+                </tr>
+            </tfoot>
+        </table>
+
+
+    </main>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>MeuSite</h3>
+                <p>Um site moderno feito com html e css.</p>
+            </div>
+            <div class="footer-col">
+                <h3>links</h3>
+                <a href="#">inicio</a>
+                <a href="#">Sobre</a>
+                <a href="#">Contato</a>
+            </div>
+            <div class="footer-col">
+                <h3>Suporte</h3>
+                <a href="#">Ajuda</a>
+                <a href="#">Termos</a>
+                <a href="#">Privacidade</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy;2025 Emerson luiz</p>
+
+            </div>
+
+           
+    </footer>
+
+</body>
+
+</html>
